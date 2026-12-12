@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.38">
+<meta name="generator" content="quarto-1.11.9">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -13,10 +13,13 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -38,14 +41,15 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-0a6b7249c26820e032cb0bd839ff02b1.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-9f117c569c988e5bc86eeab407260128.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-0674c0a95996d4cb517897f26672e943.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="dark">
 <script src="../site_libs/quarto-contrib/iconify-2.1.0/iconify-icon.min.js"></script>
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
@@ -96,12 +100,6 @@ ul.task-list li input[type="checkbox"] {
       window['quarto-listing-loaded']();
     }
   });
-
-  window.addEventListener('hashchange',() => {
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  })
   </script>
 
   <script>window.backupDefine = window.define; window.define = undefined;</script><script src="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.js"></script>
@@ -150,19 +148,18 @@ window.Quarto = {
 
 <link rel="alternate" type="application/rss+xml" title="James Thurgood" href="blog.xml" data-external="1"></head>
 
-<body class="nav-fixed quarto-light">
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top quarto-banner">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="../index.html">
     <span class="navbar-title">James Thurgood</span>
     </a>
   </div>
-            <div id="quarto-search" class="" title="Search"></div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -209,6 +206,7 @@ window.Quarto = {
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
 </div>
+            <div id="quarto-search" class="" title="Search"></div>
       </div> <!-- /container-fluid -->
     </nav>
 </header>
@@ -240,9 +238,9 @@ window.Quarto = {
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
         
-    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(3)</span></div><div class="category" data-category="Q2xhdWRl">Claude <span class="quarto-category-count">(1)</span></div><div class="category" data-category="RGVlcFNlZWs=">DeepSeek <span class="quarto-category-count">(1)</span></div><div class="category" data-category="RG9ja2Vy">Docker <span class="quarto-category-count">(1)</span></div><div class="category" data-category="R1BVcw==">GPUs <span class="quarto-category-count">(1)</span></div><div class="category" data-category="TExN">LLM <span class="quarto-category-count">(1)</span></div><div class="category" data-category="TUNQ">MCP <span class="quarto-category-count">(1)</span></div><div class="category" data-category="UXdlbg==">Qwen <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Ukw=">RL <span class="quarto-category-count">(1)</span></div><div class="category" data-category="VGlueVplcm8=">TinyZero <span class="quarto-category-count">(1)</span></div></div></div>
+    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(4)</span></div><div class="category" data-category="Q2hhdEdQVA==">ChatGPT <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Q2xhdWRl">Claude <span class="quarto-category-count">(2)</span></div><div class="category" data-category="RGVlcFNlZWs=">DeepSeek <span class="quarto-category-count">(1)</span></div><div class="category" data-category="RG9ja2Vy">Docker <span class="quarto-category-count">(1)</span></div><div class="category" data-category="R1BVcw==">GPUs <span class="quarto-category-count">(1)</span></div><div class="category" data-category="TExN">LLM <span class="quarto-category-count">(2)</span></div><div class="category" data-category="TUNQ">MCP <span class="quarto-category-count">(1)</span></div><div class="category" data-category="TXVzZQ==">Muse <span class="quarto-category-count">(1)</span></div><div class="category" data-category="UXdlbg==">Qwen <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Ukw=">RL <span class="quarto-category-count">(1)</span></div><div class="category" data-category="VGlueVplcm8=">TinyZero <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Vm9pY2U=">Voice <span class="quarto-category-count">(1)</span></div></div></div>
 <!-- main -->
-<main class="content quarto-banner-title-block column-page-left" id="quarto-document-content">
+<main class="content quarto-banner-title-block column-page-left" id="quarto-document-content" tabindex="-1">
 
 
 
@@ -277,22 +275,62 @@ window.Quarto = {
     </div>
 </div>
 <div class="list quarto-listing-default">
-<div class="quarto-post image-right" data-index="0" data-listing-date-sort="1782086400000" data-listing-file-modified-sort="1782395535643" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="8" data-listing-word-count-sort="1548">
-<div class="thumbnail"><a href="../blog/posts/finish_line_faint/the-finish-line-faint.html" class="no-external">
+<div class="quarto-post image-right" data-index="0" data-categories="TExNJTJDVm9pY2UlMkNDaGF0R1BUJTJDQ2xhdWRlJTJDTXVzZQ==" data-listing-date-sort="1796947200000" data-listing-file-modified-sort="1797036785030" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="7" data-listing-word-count-sort="1324">
+<div class="thumbnail"><a href="../blog/posts/voice2voice/voice2voice.html" class="no-external-icon">
+
+<img loading="lazy" src="../blog/posts/voice2voice/muse-receptionist.webp" class="thumbnail-image">
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="../blog/posts/voice2voice/voice2voice.html" class="no-external-icon">Different Voice Models and Their Different Approaches</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('TExN'); return false;">LLM</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('Vm9pY2U='); return false;">Voice</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('Q2hhdEdQVA=='); return false;">ChatGPT</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('Q2xhdWRl'); return false;">Claude</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('TXVzZQ=='); return false;">Muse</div>
+
+</div>
+<div class="listing-description">
+<a href="../blog/posts/voice2voice/voice2voice.html" class="no-external-icon">
+As someone who loves being outdoors, and has a spaniel who needs regular exercise, I’m always looking for ways to stay productive when I’m not sitting down at a computer.…
+</a>
+</div>
+</div>
+<div class="metadata">
+<a href="../blog/posts/voice2voice/voice2voice.html" class="no-external-icon">
+<div class="listing-date">
+11 Dec 26
+</div>
+<div class="listing-reading-time">7 min</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="1" data-listing-date-sort="1782086400000" data-listing-file-modified-sort="1797036785030" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="8" data-listing-word-count-sort="1548">
+<div class="thumbnail"><a href="../blog/posts/finish_line_faint/the-finish-line-faint.html" class="no-external-icon">
 
 <img loading="lazy" src="../blog/posts/finish_line_faint/IMG-20260620-WA0011.jpg" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="../blog/posts/finish_line_faint/the-finish-line-faint.html" class="no-external">Crossing the Line, Then the Floor</a>
+<a href="../blog/posts/finish_line_faint/the-finish-line-faint.html" class="no-external-icon">Crossing the Line, Then the Floor</a>
 </h3>
-<div class="delink listing-description"><a href="../blog/posts/finish_line_faint/the-finish-line-faint.html" class="no-external">
+<div class="listing-description">
+<a href="../blog/posts/finish_line_faint/the-finish-line-faint.html" class="no-external-icon">
  <em>Credit: Nick Ward</em>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="../blog/posts/finish_line_faint/the-finish-line-faint.html" class="no-external">
+<a href="../blog/posts/finish_line_faint/the-finish-line-faint.html" class="no-external-icon">
 <div class="listing-date">
 22 Jun 26
 </div>
@@ -300,15 +338,15 @@ window.Quarto = {
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="1" data-categories="TExNJTJDTUNQJTJDQ2xhdWRlJTJDRG9ja2Vy" data-listing-date-sort="1742515200000" data-listing-file-modified-sort="1782395535632" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="10" data-listing-word-count-sort="1841">
-<div class="thumbnail"><a href="../blog/posts/MCP_servers/index.html" class="no-external">
+<div class="quarto-post image-right" data-index="2" data-categories="TExNJTJDTUNQJTJDQ2xhdWRlJTJDRG9ja2Vy" data-listing-date-sort="1742515200000" data-listing-file-modified-sort="1797036785013" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="10" data-listing-word-count-sort="1841">
+<div class="thumbnail"><a href="../blog/posts/MCP_servers/index.html" class="no-external-icon">
 
 <img loading="lazy" src="../blog/posts/MCP_servers/mandatory_ai_generated_image2.jpg" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="../blog/posts/MCP_servers/index.html" class="no-external">A Hands-On Guide to MCP: Adding Search to Claude Before Anthropic Did</a>
+<a href="../blog/posts/MCP_servers/index.html" class="no-external-icon">A Hands-On Guide to MCP: Adding Search to Claude Before Anthropic Did</a>
 </h3>
 <div class="listing-categories">
 
@@ -321,12 +359,14 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('RG9ja2Vy'); return false;">Docker</div>
 
 </div>
-<div class="delink listing-description"><a href="../blog/posts/MCP_servers/index.html" class="no-external">
+<div class="listing-description">
+<a href="../blog/posts/MCP_servers/index.html" class="no-external-icon">
 Until yesterday, Claude was one of the few LLMs which didn’t natively have a search capability. As use of LLMs becomes more normalised, we expect more of them, and…
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="../blog/posts/MCP_servers/index.html" class="no-external">
+<a href="../blog/posts/MCP_servers/index.html" class="no-external-icon">
 <div class="listing-date">
 21 Mar 25
 </div>
@@ -334,15 +374,15 @@ Until yesterday, Claude was one of the few LLMs which didn’t natively have a s
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="2" data-categories="RGVlcFNlZWslMkNSTCUyQ0dQVXMlMkNRd2VuJTJDVGlueVplcm8=" data-listing-date-sort="1738454400000" data-listing-file-modified-sort="1782395535639" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="21" data-listing-word-count-sort="4125">
-<div class="thumbnail"><a href="../blog/posts/Replicating_DeepSeeks_Breakthrough_on_a_Budget/index.html" class="no-external">
+<div class="quarto-post image-right" data-index="3" data-categories="RGVlcFNlZWslMkNSTCUyQ0dQVXMlMkNRd2VuJTJDVGlueVplcm8=" data-listing-date-sort="1738454400000" data-listing-file-modified-sort="1797036785024" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="21" data-listing-word-count-sort="4125">
+<div class="thumbnail"><a href="../blog/posts/Replicating_DeepSeeks_Breakthrough_on_a_Budget/index.html" class="no-external-icon">
 
 <img loading="lazy" src="../blog/posts/Replicating_DeepSeeks_Breakthrough_on_a_Budget/mandatory_ai_generated_image.jpg" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="../blog/posts/Replicating_DeepSeeks_Breakthrough_on_a_Budget/index.html" class="no-external">Replicating DeepSeek’s Breakthrough on a Budget: How RL Transforms Tiny Models into Thinkers</a>
+<a href="../blog/posts/Replicating_DeepSeeks_Breakthrough_on_a_Budget/index.html" class="no-external-icon">Replicating DeepSeek’s Breakthrough on a Budget: How RL Transforms Tiny Models into Thinkers</a>
 </h3>
 <div class="listing-categories">
 
@@ -357,12 +397,14 @@ Until yesterday, Claude was one of the few LLMs which didn’t natively have a s
 <div class="listing-category" onclick="window.quartoListingCategory('VGlueVplcm8='); return false;">TinyZero</div>
 
 </div>
-<div class="delink listing-description"><a href="../blog/posts/Replicating_DeepSeeks_Breakthrough_on_a_Budget/index.html" class="no-external">
+<div class="listing-description">
+<a href="../blog/posts/Replicating_DeepSeeks_Breakthrough_on_a_Budget/index.html" class="no-external-icon">
 Amongst all the hype around DeepSeek, you may have spotted the following headline.
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="../blog/posts/Replicating_DeepSeeks_Breakthrough_on_a_Budget/index.html" class="no-external">
+<a href="../blog/posts/Replicating_DeepSeeks_Breakthrough_on_a_Budget/index.html" class="no-external-icon">
 <div class="listing-date">
 02 Feb 25
 </div>
@@ -451,7 +493,8 @@ Amongst all the hype around DeepSeek, you may have spotted the following headlin
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -460,8 +503,69 @@ Amongst all the hype around DeepSeek, you may have spotted the following headlin
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+          if (!link.classList.contains('no-external-icon')) {
+          }
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -475,6 +579,7 @@ Amongst all the hype around DeepSeek, you may have spotted the following headlin
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -637,44 +742,54 @@ Amongst all the hype around DeepSeek, you may have spotted the following headlin
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -772,6 +887,9 @@ Amongst all the hype around DeepSeek, you may have spotted the following headlin
       }
     }
   });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script>
 </div> <!-- /content -->
 <footer class="footer">

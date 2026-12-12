@@ -9,8 +9,128 @@
 <link>https://jamesthurgood.com/blog/blog.html</link>
 <atom:link href="https://jamesthurgood.com/blog/blog.xml" rel="self" type="application/rss+xml"/>
 <description></description>
-<generator>quarto-1.9.38</generator>
-<lastBuildDate>Mon, 22 Jun 2026 00:00:00 GMT</lastBuildDate>
+<generator>quarto-1.11.9</generator>
+<lastBuildDate>Fri, 11 Dec 2026 00:00:00 GMT</lastBuildDate>
+<item>
+  <title>Different Voice Models and Their Different Approaches</title>
+  <dc:creator>James Thurgood</dc:creator>
+  <link>https://jamesthurgood.com/blog/posts/voice2voice/voice2voice.html</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p>As someone who loves being outdoors, and has a spaniel who needs regular exercise, I’m always looking for ways to stay productive when I’m not sitting down at a computer. Ideally by listening, but also by writing and getting tasks done.</p>
+<p>For a long time, with ChatGPT and Claude, that has felt like a compromise. I could dictate something, stop and start the transcription, send it to the model, wait for the text reply, read it on my phone, then press play to hear it read back. My phone was out, my eyes were on the screen, and the dog walk kept getting interrupted.</p>
+<p>Trying Muse, Meta’s agent, has been the first time it has felt different. Its real-time voice launched in early November 2026, so I’ve only had about a month with it, but I can walk along, have a conversation, and actually create and build things as I go. This post started that way. That dream of a dog walk not being time lost is starting to come true.</p>
+<p>This is an informal blog about my observations, not a benchmark, and the versions are not like for like.</p>
+<section id="why-voice-to-voice-matters" class="level1">
+<h1>Why Voice-to-Voice Matters</h1>
+<p>Voice matters when your hands and eyes are busy. On a dog walk, in the car, or in a queue.</p>
+<p>As technologists we often get carried away with how cool the technology is, but as a user I want something simpler. I want it to work, to be well-bounded, and to save me time. I’d happily talk to a voice agent for a routine task if it let me skip a long queue and did not send me in endless circles, in the same way I use self-scan in the supermarket because it’s quicker than queuing for a human.</p>
+<p>The hard part is balancing a human-like conversation and speed of response with actually being useful, whether that means a deeper level of intelligence or looking something up.</p>
+</section>
+<section id="three-ways-to-build-it" class="level1">
+<h1>Three Ways to Build It</h1>
+<p>There are now three broad ways to build a voice model, and the trade-off between them explains most of what follows.</p>
+<p>The first is cascaded. Speech is turned into text, a language model works in text, and the answer is turned back into speech. You get control, guardrails, and tool calls in the middle, because everything passes through text. You also get latency, because every handover takes time.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://jamesthurgood.com/blog/posts/voice2voice/cascaded-flow.webp" class="img-fluid figure-img"></p>
+<figcaption>Cascaded flow, voice in, speech to text, language model, text to speech, voice out</figcaption>
+</figure>
+</div>
+<p>The second is true voice-to-voice. Voice goes straight into a single model, and voice comes straight out the other side. There’s no text in the middle, so it can respond quickly and feel like a conversation. The downside, at least in the early versions, was control. It was harder to integrate tools, run guardrails, or see exactly what had happened.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://jamesthurgood.com/blog/posts/voice2voice/voice-to-voice-flow.webp" class="img-fluid figure-img"></p>
+<figcaption>True voice-to-voice flow, voice in, single model, voice out</figcaption>
+</figure>
+</div>
+<p>The third is full-duplex with background delegation. Full-duplex simply means listening and speaking at the same time, so either side can interrupt, like a real conversation. The deeper work, such as search or a longer task, is delegated to another model or agent in the background while the conversation continues. That is the pattern that is now emerging, and it’s why the old speed against control trade-off is getting easier to balance.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://jamesthurgood.com/blog/posts/voice2voice/full-duplex-flow.webp" class="img-fluid figure-img"></p>
+<figcaption>Full-duplex flow, conversation model listening and speaking while background work is delegated</figcaption>
+</figure>
+</div>
+</section>
+<section id="chatgpt-advanced-voice-mode" class="level1">
+<h1>ChatGPT Advanced Voice Mode</h1>
+<p>The first voice mode I used properly was ChatGPT’s Advanced Voice Mode, from OpenAI, in the GPT-4o era. That was true voice-to-voice.</p>
+<p>What struck me first was how good the conversation felt. It responded quickly, I could interrupt it, and OpenAI had clearly optimised for that part.</p>
+<p>The problem was depth. I kept getting generic answers delivered with total confidence. It was fast and fluent, but there was not much insight behind it.</p>
+<p>It’s like a really keen person in the pub. Very confident, quick to jump in, but wishy-washy, and you don’t get much substance.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://jamesthurgood.com/blog/posts/voice2voice/chatgpt-pub.webp" class="img-fluid figure-img"></p>
+<figcaption>ChatGPT, confident but wishy-washy pub regular</figcaption>
+</figure>
+</div>
+<p>A side note on context. A lot has changed since then, and GPT-Live, the most recent version, is much, much better. I’ve only just tried it, so I’m not treating it as part of the main comparison here, but it is a good example of that third pattern, full-duplex conversation with deeper work delegated in the background.</p>
+</section>
+<section id="dictation-as-push-to-talk" class="level1">
+<h1>Dictation as Push-to-Talk</h1>
+<p>After ChatGPT, my behaviour changed. I stopped using live voice-to-voice and went back to dictation, either from my phone keyboard or from within the model.</p>
+<p>I’d dictate a question, send it as text, wait 15 or 30 seconds, then have the answer read back. Slower, and my hand was back out, but I got better answers.</p>
+<p>The pause also helped. I could stop, think, and compose what I wanted to say. It was push-to-talk, and I was in control of the turn taking, rather than waiting for the model to jump back in.</p>
+<p>That insight stuck with me. Sometimes I don’t want a live conversation. I want time to think, and I want to give the model time to think, so I get a better answer.</p>
+</section>
+<section id="claude-voice-mode" class="level1">
+<h1>Claude Voice Mode</h1>
+<p>Claude felt like a middle ground. As far as I could tell it still went through text, but it was optimised for speed.</p>
+<p>What I noticed, and this is my observation rather than a documented feature, was the filler. It would start with a few holding words while it searched in the background, then come back after a small delay with the full answer.</p>
+<p>That small delay matters. The conversation does not die while it’s thinking, and you get a proper answer at the end of it.</p>
+<p>Claude is like a librarian at the desk. It says just a moment while it checks in the back, gives you a little holding word, then brings back the proper answer. Considered, a bit slower, but you trust there’s actual thought behind it.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://jamesthurgood.com/blog/posts/voice2voice/claude-librarian.webp" class="img-fluid figure-img"></p>
+<figcaption>Claude, librarian at the desk</figcaption>
+</figure>
+</div>
+</section>
+<section id="muse" class="level1">
+<h1>Muse</h1>
+<p>Muse is the main thing I have been trying, and it’s where the dog walk idea has started to work.</p>
+<p>I can ask a question, Muse goes off and searches or does work asynchronously in the background, and we carry on talking about something else. I don’t have to keep my phone out to start and stop a transcription, read a reply, and press play to hear it back. We just keep walking and talking, and the work arrives when it’s ready.</p>
+<p>That is genuinely useful. We have used it to research, to store ideas, to draft this post, and to build things in the background, all while the conversation continued. For the first time, the walk feels productive in the way I wanted, by listening, writing, and performing tasks, without sitting at a computer.</p>
+<p>The downside is oversight. I have no clear view of how long background work will take, and sometimes it can take a while, with no obvious sign of progress. You have to trust that the runners are actually running.</p>
+<p>To me, Muse is like talking to a receptionist who has runners. She sends people out to the back room to find things out, while the conversation at the desk continues.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://jamesthurgood.com/blog/posts/voice2voice/muse-receptionist.webp" class="img-fluid figure-img"></p>
+<figcaption>Muse, receptionist with runners to the back room</figcaption>
+</figure>
+</div>
+</section>
+<section id="conclusions" class="level1">
+<h1>Conclusions</h1>
+<p>Voice-to-voice is a trade-off between latency, depth, and control, and each model chooses a different point on that line. The newer full-duplex and delegation pattern suggests that trade-off is getting easier, but it does not remove it.</p>
+<p>Some key takeaways from my observations:</p>
+<ul>
+<li>Cascaded voice gives control, but the handovers add latency.</li>
+<li>Early true voice-to-voice felt like a conversation, but the answers were generic.</li>
+<li>Dictation as push-to-talk is slower, but it gives me time to think and control over turn taking.</li>
+<li>Claude holds the conversation while it searches, then returns a fuller answer.</li>
+<li>Muse searches and works asynchronously while we keep talking, which is what makes a dog walk productive, but I have little oversight of how long that work will take.</li>
+<li>As a user, I don’t need the coolest technology. I need it to be good, well-bounded, and quicker than the alternative.</li>
+</ul>
+<p>Have you tried voice mode with ChatGPT, Claude, or Muse? Which approach works best for you?</p>
+
+
+</section>
+
+ ]]></description>
+  <category>LLM</category>
+  <category>Voice</category>
+  <category>ChatGPT</category>
+  <category>Claude</category>
+  <category>Muse</category>
+  <guid>https://jamesthurgood.com/blog/posts/voice2voice/voice2voice.html</guid>
+  <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+  <media:content url="https://jamesthurgood.com/blog/posts/voice2voice/muse-receptionist.webp" medium="image" type="image/webp"/>
+</item>
 <item>
   <title>Crossing the Line, Then the Floor</title>
   <dc:creator>James Thurgood</dc:creator>
@@ -104,7 +224,7 @@
  ]]></description>
   <guid>https://jamesthurgood.com/blog/posts/finish_line_faint/the-finish-line-faint.html</guid>
   <pubDate>Mon, 22 Jun 2026 00:00:00 GMT</pubDate>
-  <media:content url="https://jamesthurgood.com/blog/posts/finish_line_faint/IMG-20260620-WA0011.jpg" medium="image" type="image/jpeg"/>
+  <media:content url="https://jamesthurgood.com/blog/posts/finish_line_faint/IMG-20260620-WA0011.jpg" medium="image" type="image/jpeg" height="108" width="144"/>
 </item>
 <item>
   <title>A Hands-On Guide to MCP: Adding Search to Claude Before Anthropic Did</title>
@@ -444,7 +564,7 @@ font-style: inherit;">;</span></span></code></pre></div></div>
   <category>Docker</category>
   <guid>https://jamesthurgood.com/blog/posts/MCP_servers/</guid>
   <pubDate>Fri, 21 Mar 2025 00:00:00 GMT</pubDate>
-  <media:content url="https://jamesthurgood.com/blog/posts/MCP_servers/mandatory_ai_generated_image2.jpg" medium="image" type="image/jpeg"/>
+  <media:content url="https://jamesthurgood.com/blog/posts/MCP_servers/mandatory_ai_generated_image2.jpg" medium="image" type="image/jpeg" height="144" width="144"/>
 </item>
 <item>
   <title>Replicating DeepSeek’s Breakthrough on a Budget: How RL Transforms Tiny Models into Thinkers</title>
@@ -1192,7 +1312,7 @@ font-style: inherit;">&gt;</span>&lt;|endoftext|&gt;</span>
   <category>TinyZero</category>
   <guid>https://jamesthurgood.com/blog/posts/Replicating_DeepSeeks_Breakthrough_on_a_Budget/</guid>
   <pubDate>Sun, 02 Feb 2025 00:00:00 GMT</pubDate>
-  <media:content url="https://jamesthurgood.com/blog/posts/Replicating_DeepSeeks_Breakthrough_on_a_Budget/mandatory_ai_generated_image.jpg" medium="image" type="image/jpeg"/>
+  <media:content url="https://jamesthurgood.com/blog/posts/Replicating_DeepSeeks_Breakthrough_on_a_Budget/mandatory_ai_generated_image.jpg" medium="image" type="image/jpeg" height="144" width="144"/>
 </item>
 </channel>
 </rss>
