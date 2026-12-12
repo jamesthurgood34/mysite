@@ -1,35 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://jamesthurgood.com/mystack/mystack.html</loc>
-    <lastmod>2026-12-12T00:53:05.030Z</lastmod>
-  </url>
-  <url>
-    <loc>https://jamesthurgood.com/blog/blog.html</loc>
-    <lastmod>2026-12-12T00:53:05.011Z</lastmod>
+    <loc>https://jamesthurgood.com/blog/posts/finish_line_faint/the-finish-line-faint.html</loc>
+    <lastmod>2026-12-12T01:02:33.944Z</lastmod>
   </url>
   <url>
     <loc>https://jamesthurgood.com/blog/posts/MCP_servers/index.html</loc>
-    <lastmod>2026-12-12T00:53:05.013Z</lastmod>
+    <lastmod>2026-12-12T01:02:33.931Z</lastmod>
   </url>
   <url>
-    <loc>https://jamesthurgood.com/blog/posts/finish_line_faint/the-finish-line-faint.html</loc>
-    <lastmod>2026-12-12T00:53:05.030Z</lastmod>
+    <loc>https://jamesthurgood.com/blog/blog.html</loc>
+    <lastmod>2026-12-12T01:02:33.930Z</lastmod>
   </url>
   <url>
     <loc>https://jamesthurgood.com/home/index.html</loc>
-    <lastmod>2026-12-12T00:53:05.030Z</lastmod>
-  </url>
-  <url>
-    <loc>https://jamesthurgood.com/blog/posts/Replicating_DeepSeeks_Breakthrough_on_a_Budget/index.html</loc>
-    <lastmod>2026-12-12T00:53:05.024Z</lastmod>
-  </url>
-  <url>
-    <loc>https://jamesthurgood.com/blog/posts/voice2voice/voice2voice.html</loc>
-    <lastmod>2026-12-12T00:53:05.030Z</lastmod>
+    <lastmod>2026-12-12T01:02:33.946Z</lastmod>
   </url>
   <url>
     <loc>https://jamesthurgood.com/feed.html</loc>
-    <lastmod>2026-12-12T00:53:05.030Z</lastmod>
+    <lastmod>2026-12-12T01:02:33.946Z</lastmod>
+  </url>
+  <url>
+    <loc>https://jamesthurgood.com/mystack/mystack.html</loc>
+    <lastmod>2026-12-12T01:02:33.948Z</lastmod>
+  </url>
+  <url>
+    <loc>https://jamesthurgood.com/blog/posts/voice2voice/voice2voice.html</loc>
+    <lastmod>2026-12-12T01:02:33.946Z</lastmod>
+  </url>
+  <url>
+    <loc>https://jamesthurgood.com/blog/posts/Replicating_DeepSeeks_Breakthrough_on_a_Budget/index.html</loc>
+    <lastmod>2026-12-12T01:02:33.940Z</lastmod>
   </url>
 </urlset>
