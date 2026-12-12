@@ -1,0 +1,104 @@
+---
+date: "2026-12-11"
+layout: post
+title: "Different Voice Models and Their Different Approaches"
+categories: [LLM, Voice, ChatGPT, Claude, Muse]
+image: muse-receptionist.webp
+---
+
+As someone who loves being outdoors, and has a spaniel who needs regular exercise, I'm always looking for ways to stay productive when I'm not sitting down at a computer. Ideally by listening, but also by writing and getting tasks done.
+
+For a long time, with ChatGPT and Claude, that has felt like a compromise. I could dictate something, stop and start the transcription, send it to the model, wait for the text reply, read it on my phone, then press play to hear it read back. My phone was out, my eyes were on the screen, and the dog walk kept getting interrupted.
+
+Trying Muse, Meta's agent, has been the first time it has felt different. Its real-time voice launched in early November 2026, so I've only had about a month with it, but I can walk along, have a conversation, and actually create and build things as I go. This post started that way. That dream of a dog walk not being time lost is starting to come true.
+
+This is an informal blog about my observations, not a benchmark, and the versions are not like for like.
+
+# Why Voice-to-Voice Matters
+
+Voice matters when your hands and eyes are busy. On a dog walk, in the car, or in a queue.
+
+As technologists we often get carried away with how cool the technology is, but as a user I want something simpler. I want it to work, to be well-bounded, and to save me time. I'd happily talk to a voice agent for a routine task if it let me skip a long queue and did not send me in endless circles, in the same way I use self-scan in the supermarket because it's quicker than queuing for a human.
+
+The hard part is balancing a human-like conversation and speed of response with actually being useful, whether that means a deeper level of intelligence or looking something up.
+
+# Three Ways to Build It
+
+There are now three broad ways to build a voice model, and the trade-off between them explains most of what follows.
+
+The first is cascaded. Speech is turned into text, a language model works in text, and the answer is turned back into speech. You get control, guardrails, and tool calls in the middle, because everything passes through text. You also get latency, because every handover takes time.
+
+![Cascaded flow, voice in, speech to text, language model, text to speech, voice out](cascaded-flow.webp)
+
+The second is true voice-to-voice. Voice goes straight into a single model, and voice comes straight out the other side. There's no text in the middle, so it can respond quickly and feel like a conversation. The downside, at least in the early versions, was control. It was harder to integrate tools, run guardrails, or see exactly what had happened.
+
+![True voice-to-voice flow, voice in, single model, voice out](voice-to-voice-flow.webp)
+
+The third is full-duplex with background delegation. Full-duplex simply means listening and speaking at the same time, so either side can interrupt, like a real conversation. The deeper work, such as search or a longer task, is delegated to another model or agent in the background while the conversation continues. That is the pattern that is now emerging, and it's why the old speed against control trade-off is getting easier to balance.
+
+![Full-duplex flow, conversation model listening and speaking while background work is delegated](full-duplex-flow.webp)
+
+# ChatGPT Advanced Voice Mode
+
+The first voice mode I used properly was ChatGPT's Advanced Voice Mode, from OpenAI, in the GPT-4o era. That was true voice-to-voice.
+
+What struck me first was how good the conversation felt. It responded quickly, I could interrupt it, and OpenAI had clearly optimised for that part.
+
+The problem was depth. I kept getting generic answers delivered with total confidence. It was fast and fluent, but there was not much insight behind it.
+
+It's like a really keen person in the pub. Very confident, quick to jump in, but wishy-washy, and you don't get much substance.
+
+![ChatGPT, confident but wishy-washy pub regular](chatgpt-pub.webp)
+
+A side note on context. A lot has changed since then, and GPT-Live, the most recent version, is much, much better. I've only just tried it, so I'm not treating it as part of the main comparison here, but it is a good example of that third pattern, full-duplex conversation with deeper work delegated in the background.
+
+# Dictation as Push-to-Talk
+
+After ChatGPT, my behaviour changed. I stopped using live voice-to-voice and went back to dictation, either from my phone keyboard or from within the model.
+
+I'd dictate a question, send it as text, wait 15 or 30 seconds, then have the answer read back. Slower, and my hand was back out, but I got better answers.
+
+The pause also helped. I could stop, think, and compose what I wanted to say. It was push-to-talk, and I was in control of the turn taking, rather than waiting for the model to jump back in.
+
+That insight stuck with me. Sometimes I don't want a live conversation. I want time to think, and I want to give the model time to think, so I get a better answer.
+
+# Claude Voice Mode
+
+Claude felt like a middle ground. As far as I could tell it still went through text, but it was optimised for speed.
+
+What I noticed, and this is my observation rather than a documented feature, was the filler. It would start with a few holding words while it searched in the background, then come back after a small delay with the full answer.
+
+That small delay matters. The conversation does not die while it's thinking, and you get a proper answer at the end of it.
+
+Claude is like a librarian at the desk. It says just a moment while it checks in the back, gives you a little holding word, then brings back the proper answer. Considered, a bit slower, but you trust there's actual thought behind it.
+
+![Claude, librarian at the desk](claude-librarian.webp)
+
+# Muse
+
+Muse is the main thing I have been trying, and it's where the dog walk idea has started to work.
+
+I can ask a question, Muse goes off and searches or does work asynchronously in the background, and we carry on talking about something else. I don't have to keep my phone out to start and stop a transcription, read a reply, and press play to hear it back. We just keep walking and talking, and the work arrives when it's ready.
+
+That is genuinely useful. We have used it to research, to store ideas, to draft this post, and to build things in the background, all while the conversation continued. For the first time, the walk feels productive in the way I wanted, by listening, writing, and performing tasks, without sitting at a computer.
+
+The downside is oversight. I have no clear view of how long background work will take, and sometimes it can take a while, with no obvious sign of progress. You have to trust that the runners are actually running.
+
+To me, Muse is like talking to a receptionist who has runners. She sends people out to the back room to find things out, while the conversation at the desk continues.
+
+![Muse, receptionist with runners to the back room](muse-receptionist.webp)
+
+# Conclusions
+
+Voice-to-voice is a trade-off between latency, depth, and control, and each model chooses a different point on that line. The newer full-duplex and delegation pattern suggests that trade-off is getting easier, but it does not remove it.
+
+Some key takeaways from my observations:
+
+- Cascaded voice gives control, but the handovers add latency.
+- Early true voice-to-voice felt like a conversation, but the answers were generic.
+- Dictation as push-to-talk is slower, but it gives me time to think and control over turn taking.
+- Claude holds the conversation while it searches, then returns a fuller answer.
+- Muse searches and works asynchronously while we keep talking, which is what makes a dog walk productive, but I have little oversight of how long that work will take.
+- As a user, I don't need the coolest technology. I need it to be good, well-bounded, and quicker than the alternative.
+
+Have you tried voice mode with ChatGPT, Claude, or Muse? Which approach works best for you?
